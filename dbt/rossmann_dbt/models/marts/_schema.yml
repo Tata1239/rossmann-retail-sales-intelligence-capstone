@@ -1,0 +1,33 @@
+﻿version: 2
+
+models:
+  - name: dim_store
+    columns:
+      - name: store
+        data_tests: [unique, not_null]
+
+  - name: dim_date
+    columns:
+      - name: full_date
+        data_tests: [unique, not_null]
+
+  - name: fct_daily_sales
+    columns:
+      - name: store
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_store')
+                field: store
+
+      - name: date
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: full_date
+
+      - name: sales
+        data_tests: [not_null]

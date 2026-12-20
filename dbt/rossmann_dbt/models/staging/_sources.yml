@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: rossmann_staging
+    schema: staging
+    tables:
+      - name: stg_train
+      - name: stg_test
+      - name: stg_store
+      - name: stg_sample_submission

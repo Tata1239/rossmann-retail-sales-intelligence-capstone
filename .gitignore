@@ -1,0 +1,39 @@
+﻿# Python environments and cache
+.venv/
+.venv_*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+**/secrets.toml
+.streamlit/secrets.toml
+
+# Data files
+data/raw/
+data/processed/
+Rossmann_Store_Sales/
+*.duckdb
+*.db
+*.parquet
+*.xlsx
+
+# dbt generated files
+**/target/
+**/logs/
+dbt_packages/
+
+# General logs and temporary files
+logs/
+*.log
+*.tmp
+
+# Editors and operating system
+.vscode/
+.DS_Store
+Thumbs.db
